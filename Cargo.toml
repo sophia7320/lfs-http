@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Read-only HTTP Git LFS CGI server for OpenWrt"
 repository = "https://github.com/sophia7320/lfs-http"
+license = "MIT"
 readme = "README.md"
 keywords = ["git", "git-lfs", "openwrt", "cgi"]
 categories = ["web-programming", "command-line-utilities"]

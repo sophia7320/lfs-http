@@ -158,3 +158,7 @@ cargo test --offline
 - 每次请求通过 CGI 启动一次进程；高并发大文件下载需要配合 uhttpd 和系统资源评估
 - 对象存储依赖本地文件系统；U 盘或仓库根目录不可用时，HTTP LFS 不可用
 - 公开仓库控制依赖 `git-daemon-export-ok` 标记文件
+
+## License
+
+MIT License，见 [LICENSE](LICENSE)。
